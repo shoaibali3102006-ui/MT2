@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Product Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            background-color: white;
+            width: 85%;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .product-image {
+            width: 50%;
+            height: 350px;
+            border: 2px solid #dddddd;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: white;
+        }
+
+        .product-image img {
+            width: 90%;
+            height: 280px;
+            object-fit: contain;
+        }
+
+        .details {
+            width: 50%;
+            color: #222244;
+        }
+
+        h1 {
+            font-size: 26px;
+            color: #202040;
+        }
+
+        p {
+            font-size: 15px;
+            color: #777777;
+            line-height: 1.6;
+        }
+
+        .price {
+            font-size: 28px;
+            color: #202040;
+            font-weight: bold;
+        }
+
+        .rating {
+            background-color: #4169e1;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #4169e1;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin: 8px;
+        }
+
+        .cart {
+            background-color: #e5e9ff;
+            color: #4169e1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>XYZ Store</h2>
+
+    <div class="container">
+
+        <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=700"
+            alt="Apple MacBook">
+        </div>
+
+        <div class="details">
+
+            <h1>APPLE MacBook Pro M1</h1>
+
+            <p>8 GB RAM / 512 GB SSD</p>
+
+            <p>13.3 inch Display, Space Grey, 1.4 kg</p>
+
+            <p><span class="rating">4.5 ★</span> (253 Reviews)</p>
+
+            <p>(43% off)</p>
+
+            <div class="price">$2100</div>
+
+            <p><del>$3650</del></p>
+
+            <button>Buy Now →</button>
+
+            <button class="cart">Add to Cart 🛒</button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
